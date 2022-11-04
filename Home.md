@@ -1,6 +1,9 @@
 Welcome in Hot-water-boiler-monitor Wiki!  
 
-* Wiring Diagram
+* Wiring Diagram  
+* Installation Instructions  
+* Go Live!  
+
 
 
 
