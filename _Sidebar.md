@@ -1,4 +1,5 @@
-* 1213  
-* 456  
-* 789  
+* Wiring Diagram  
+* Installation Instructions  
+* Go Live!  
+
 
