@@ -1,5 +1,5 @@
 * Home  
-* [Wiring Diagram][Wiring Diagram]  
+* Wiring Diagram
 * Installation Instructions  
 * Go Live!  
 
