@@ -5,7 +5,7 @@ More Information:
 * [Electrical Schematic](https://github.com/jerry4174/Hot-water-boiler-monitor/wiki/Electrical-Schematic)  
 * [Wiring Diagram](https://github.com/jerry4174/Hot-water-boiler-monitor/wiki/Wiring-Diagram)  
 * [Installation Instructions](https://github.com/jerry4174/Hot-water-boiler-monitor/wiki/Installation-Instructions)  
-* [Usage](https://github.com/jerry4174/Hot-water-boiler-monitor/wiki/Usage)    
+* [Usage](https://github.com/jerry4174/Hot-water-boiler-monitor#usage)    
 
 
 
