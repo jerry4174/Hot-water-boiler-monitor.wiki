@@ -14,6 +14,6 @@
   - The device is switched off:        
       elif float(volts) < 2 and boiler1 == "on":  
 * So you can test the monitor without boiler. Check the log file for the switching results.
-* Everything is working, so you can [Usage](https://github.com/jerry4174/Hot-water-boiler-monitor#usage)
+* Everything is working, so you can go to [Usage](https://github.com/jerry4174/Hot-water-boiler-monitor#usage)
 
     
